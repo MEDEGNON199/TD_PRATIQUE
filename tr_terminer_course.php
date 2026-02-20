@@ -1,5 +1,5 @@
 <?php
-require_once "nono.php";
+include "nono.php";
 
 if(isset($_POST['terminer'])) {
     $course_id = intval($_POST['course_id']);

@@ -1,5 +1,5 @@
 <?php
-require_once "nono.php";
+include "nono.php";
 
 /* ===== AFFICHER LES COURSES ===== */
 $liste = "SELECT c.*, ch.nom, ch.prenoms 

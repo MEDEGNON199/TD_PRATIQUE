@@ -1,5 +1,5 @@
 <?php
-require_once "nono.php";
+include "nono.php";
 
 // Récupérer les courses en cours
 $requete_courses = "SELECT c.*, ch.nom, ch.prenoms 
